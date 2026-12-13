@@ -134,5 +134,5 @@ Als Faustregel würde ich ein **15–20-W-Solarpanel** und eine Akkukapazität v
 *Diese Schätzung basiert auf dem Stromverbrauch eines Heltec V3.*
 
 ---
-![Profile views](https://hits.sh/github.com/gh4chris.svg?style=flat-square&label=Profile%20Views&color=green)   
-![Profile views](https://hits.sh/github.com/gh4chris.svg?style=plastic&view=today-total)
+![Profile views](https://hits.sh/github.com/gh4chris/Off_grid-Solar-Nodes.svg?style=flat-square&label=Profile%20Views&color=green)   
+![Profile views](https://hits.sh/github.com/gh4chris/Off_grid-Solar-Nodes.svg?style=plastic&view=today-total)
